@@ -1,16 +1,25 @@
-# React + Vite
+# EbidHub-react — Initial Vite + React + Firebase Project Baseline
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+[![Vite](https://img.shields.io/badge/Vite-React-646CFF?style=for-the-badge&logo=vite)](https://vitejs.dev/)
 
-Currently, two official plugins are available:
+Initial **Vite + React 18 + Firebase** project scaffold for the **E-BidHub** auction marketplace, later completed and shipped in [`Yogesh5201/EbidHub-final`](https://github.com/Yogesh5201/EbidHub-final).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Included Baseline Configuration
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `package.json` — Dependencies configured for `react`, `react-dom`, `react-router-dom`, and `firebase`.
+- `vite.config.js` & `eslint.config.js` — Build and lint toolchain baseline.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Related Complete Implementation
+
+For the full multi-page bidding frontend, see [`Yogesh5201/EbidHub-final`](https://github.com/Yogesh5201/EbidHub-final).
+
+---
+
+## License
+
+MIT License — Copyright (c) 2026 Yogesh Kumar. See [LICENSE](LICENSE).
